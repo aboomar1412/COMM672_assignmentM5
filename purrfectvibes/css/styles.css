@@ -1,0 +1,168 @@
+/* General Settings */
+body {
+    background-color: #F2F2F2;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+    line-height: 1.4em;
+    margin: 0;
+}
+
+.container {
+    width: 1200px;
+    max-width: 100%;
+    padding:20px;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    margin: 1em 0;
+}
+
+h2, h3 {
+    text-align: center;
+
+}
+
+a {
+    color: #b3679b;
+}
+
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+/* Header & Nav */
+header {
+    position: sticky;
+    top: 0;
+    height: 110px;
+    background-color: #F2F2F2;
+    z-index: 1000;
+    border-bottom: 1px solid #ddd;
+
+}
+
+.logo {
+    float: left;
+    width: 250px;
+}
+
+nav {
+    float: right;
+    margin-top: 25px; /* Adjust based on logo alignment */
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+    
+}
+
+nav ul li a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #e6a563;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #FFCF83;
+    height: 400px; /* Adjust height as needed */
+    padding: 40px 0;
+}
+
+.hero-content {
+    float: left;
+    width: 50%;
+    margin-top: -25px; /* Centering text vertically */
+}
+
+.hero-image {
+    float: right;
+    width: 25%;
+    
+}
+
+.btn-read-more {
+    display: inline-block;
+    background-color: #222e50;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 10px;
+    border: 2px solid #222e50;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.btn-read-more:hover {
+    background-color: transparent;
+    color: #222e50;
+}
+
+/* Features, Testimonials, Team Sections */
+.section-center {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.feature-block, .testimonial-block, .team-block {
+    display: inline-block;
+    vertical-align: top;
+    text-align: center; /* Keeps text inside blocks readable */
+}
+
+.feature-block {
+    width: 325px;
+    padding: 20px;
+    margin: 20px;
+    background: white; /* Match screenshot cards */
+}
+
+.testimonials-section {
+    background-color: #222e50;
+    color: white;
+    padding: 50px 0;
+    font-weight: bold;
+    text-align: center;
+}
+
+.testimonial-block {
+    width: 300px;
+    padding: 10px;
+    margin: 20px;
+    background: white;
+    color: #333;
+}
+
+.team-block {
+    width: 210px;
+    text-align: center;
+    margin: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #D9D9D9;
+    text-align: center;
+    padding: 30px 0;
+    color: #333;
+    font-weight: bold;
+}
+
+.social-icon {
+    background-color: #D9D9D9;
+    width: 35px;
+    display: inline;
+}
